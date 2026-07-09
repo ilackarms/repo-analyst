@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "repo-analyst",
+  "displayName": "Repo Analyst",
+  "version": "0.1.0",
+  "description": "Turn any git repository into answers: generate release notes between two refs, map a codebase's architecture for onboarding, and find churn hotspots that predict where bugs live. Works on any clonable repo with nothing but git.",
+  "author": {
+    "name": "Scott Weiss",
+    "url": "https://github.com/ilackarms"
+  },
+  "repository": "https://github.com/ilackarms/repo-analyst",
+  "license": "Apache-2.0",
+  "keywords": [
+    "git",
+    "release-notes",
+    "changelog",
+    "architecture",
+    "onboarding",
+    "code-analysis",
+    "release-engineering"
+  ]
+}
