@@ -40,7 +40,7 @@ resolves and pins the commit, scans the bundle, and serves it to harness
 deployments:
 
 ```yaml
-apiVersion: v1alpha1
+apiVersion: ar.dev/v1alpha1
 kind: Plugin
 metadata:
   name: repo-analyst
